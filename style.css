@@ -1,0 +1,77 @@
+body {
+    background-color:rgb(204, 226, 243);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.header {
+    text-align: center;
+}
+.street {
+    width: 300px;
+    height: 300px;
+}
+.header__title {
+    font-size: 32px;
+}
+.header__subtitle {
+    color: rgb(1, 89, 172);
+}
+main {
+    border: 2px solid rgb(1, 89, 172);
+    text-align: center;
+}
+
+.skills ol {
+    list-style: none;
+    text-align: left;
+}
+
+.separator {
+    width: 50%;
+    height: 3px;
+    background-color:rgb(1, 89, 172) ;
+}
+
+.video iframe {
+    width: 1000px;
+    height: 600px;
+    border: none;
+}
+
+.hobbies ol {
+    list-style: none;
+    text-align: left;
+}
+
+.ed__table {
+    border-collapse: collapse;
+    width: 40%;
+    margin: auto;
+    
+
+}
+
+.ed__table th,
+.ed__table td {
+    border: 1px solid rgb(1, 89, 172);
+    padding: 10px;
+}
+
+.quote {
+    font-size: 32px;
+    font-style: italic;
+}
+
+.form input{
+    width: 20%;
+
+}
+.interaction {
+width: 100%;
+}
+
+footer {
+    height: 100px;
+    text-align: center;
+    background-color: rgb(152, 194, 236);;
+}
